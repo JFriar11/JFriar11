@@ -61,6 +61,5 @@ An interactive dashboard for researching momentum factors, backtesting rule-base
 ## Let's Connect
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/jackfriar/)
-- 💻 [GitHub](https://github.com/JFriar11)
 
 *Always interested in connecting with people working in software engineering, AI, data science, and sports analytics.*
